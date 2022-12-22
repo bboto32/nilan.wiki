@@ -1,3 +1,3 @@
-**Q:** Why is there missing functionality on my CTS602 device?
+**Q:** Why is there functionality missing on my CTS602 device?
 
 **A:** The older models without the HMI350T touch panel are missing a lot of functions. There are differences depending on your ModBus version. To my knowledge Nilan offers upgrades to the older models to get them up to ModBus Version 19 (Firmware 2.38o), but even this is missing some crucial functionality to some users. The only option is to upgrade to the HMI350T touch panel to get to ModBus version 22+. https://www.en.nilan.dk/products/accessories/control-panels/cts602-hmi-upgrade-kit
