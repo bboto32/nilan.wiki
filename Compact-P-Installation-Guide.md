@@ -24,7 +24,7 @@ Default IP address of the bridge is [http://192.168.1.200](http://192.168.1.200)
 
 4. Install Integration\
 Copy the [nilan folder](https://github.com/veista/nilan/tree/master/custom_components/nilan) into "custom_components" folder in your HA ("File editor" add-on may help. "custom_components" folder should exists, where the configuration.yaml file is placed (usually homeassistant/configuration.yaml). If it does not exist, create the folder.).\
-Restart HA.\____
+Restart HA.\
 Add Nilan from Integrations.
 
     If you do not want to install it manually, you can install it from HACS.
